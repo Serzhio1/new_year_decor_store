@@ -1,0 +1,35 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local env / secrets
+.env
+*.local
+
+# Logs
+*.log
+logs/
+
+# Local runtime data
+data/
+.attach_pid*
+
+# NOTE:
+# pki/out/ demo certificates ARE committed on purpose so that
+# `docker compose up` works out of the box for the homework checker.
+# Never reuse these keys outside this educational project.
